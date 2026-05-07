@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "SpendSmart",
+    "slug": "spendsmart",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "spendsmart",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F7F2"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
+
